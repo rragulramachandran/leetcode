@@ -49,3 +49,13 @@ java RemoveElement
 
 - **LeetCode:** [View LeetCode Profile](https://leetcode.com/u/rragulramachandran/)
 - **TakeUForward:** [View TakeUForward Progress](https://takeuforward.org/profile/ragulr)
+
+<!-- LEETCODE-AUTO-START -->
+
+## Automatically Added LeetCode Solutions
+
+| Problem | Topic | Language |
+|---|---|---|
+| [1. Two Sum](./Arrays/TwoSum.py) | Arrays | Python | |
+
+<!-- LEETCODE-AUTO-END -->
